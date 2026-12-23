@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi dan berita Koperasi Desa Merah Putih Kedungsoko.">
+    <title>Berita - Koperasi Merah Putih Kedungsoko</title>
+    <link rel="stylesheet" href="berita.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                <img src="kopdes.jpg" alt="Logo Koperasi">
+                <div>
+                    <strong>KOPERASI DESA</strong>
+                    <span>MERAH PUTIH KEDUNGSOKO</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="berita.html" class="active">Berita</a>
+                <a href="index.html#tentang">Tentang Kami</a>
+                <a href="index.html#kontak">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO BERITA -->
+    <section class="news-hero">
+        <div class="container">
+            <span class="eyebrow">INFORMASI DAN KEGIATAN</span>
+            <h1>Berita Koperasi<br><span>Merah Putih Kedungsoko</span></h1>
+            <p>
+                Ikuti informasi, perkembangan, kegiatan, dan kabar terbaru
+                Koperasi Desa Merah Putih Kedungsoko.
+            </p>
+        </div>
+    </section>
+
+    <!-- KONTEN BERITA -->
+    <main class="container news-main">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">KABAR KOPERASI</span>
+                <h2>Informasi Terbaru</h2>
+                <p>Berbagai informasi seputar kegiatan dan pelayanan koperasi.</p>
+            </div>
+        </div>
+
+        <!-- PENCARIAN -->
+        <div class="news-tools">
+            <input
+                type="search"
+                id="searchNews"
+                placeholder="Cari berita..."
+                aria-label="Cari berita"
+            >
+        </div>
+
+        <!-- FILTER -->
+        <div class="news-filters">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="kegiatan">Kegiatan</button>
+            <button class="filter-btn" data-filter="informasi">Informasi</button>
+            <button class="filter-btn" data-filter="produk">Produk</button>
+            <button class="filter-btn" data-filter="pengumuman">Pengumuman</button>
+        </div>
+
+        <!-- BERITA UTAMA -->
+        <section class="featured-news">
+            <div class="featured-image">
+                <img src="koprasi.png" alt="Ilustrasi bangunan koperasi">
+                <span>BERITA UTAMA</span>
+            </div>
+
+            <div class="featured-content">
+                <span class="news-category">INFORMASI KOPERASI</span>
+                <h2>Mengenal Koperasi Desa Merah Putih Kedungsoko</h2>
+                <p>
+                    Koperasi Desa Merah Putih Kedungsoko hadir sebagai wadah
+                    untuk mendukung kegiatan ekonomi masyarakat desa melalui
+                    pelayanan dan penyediaan berbagai kebutuhan masyarakat.
+                </p>
+                <a href="#daftarBerita" class="read-more">Lihat Berita Lainnya →</a>
+            </div>
+        </section>
+
+        <!-- DAFTAR BERITA -->
+        <section class="news-list-section" id="daftarBerita">
+            <div class="news-grid" id="newsGrid">
+
+                <article class="news-card"
+                    data-category="kegiatan"
+                    data-title="kegiatan dan pelayanan koperasi kedungsoko">
+
+                    <div class="news-image">
+                        <img src="koprasi.png" alt="Koperasi Kedungsoko">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">KEGIATAN</span>
+                        <h3>Kegiatan dan Pelayanan Koperasi Kedungsoko</h3>
+                        <p>
+                            Informasi mengenai kegiatan pelayanan koperasi
+                            untuk membantu memenuhi kebutuhan masyarakat desa.
+                        </p>
+                        <a href="index.html#kontak" class="read-more">Informasi lebih lanjut →</a>
+                    </div>
+                </article>
+
+                <article class="news-card"
+                    data-category="informasi"
+                    data-title="peran koperasi dalam mendukung ekonomi masyarakat">
+
+                    <div class="news-image">
+                        <img src="kopdes.jpg" alt="Logo Koperasi Merah Putih">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">INFORMASI</span>
+                        <h3>Peran Koperasi dalam Mendukung Ekonomi Masyarakat</h3>
+                        <p>
+                            Koperasi menjadi salah satu wadah kerja sama
+                            masyarakat untuk mengembangkan kegiatan ekonomi desa.
+                        </p>
+                        <a href="index.html#tentang" class="read-more">Pelajari lebih lanjut →</a>
+                    </div>
+                </article>
+
+                <article class="news-card"
+                    data-category="produk"
+                    data-title="mengenal produk kebutuhan pokok koperasi">
+
+                    <div class="news-image">
+                        <img src="beras.jpeg" alt="Produk beras SPHP">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">PRODUK</span>
+                        <h3>Mengenal Produk Kebutuhan Pokok Koperasi</h3>
+                        <p>
+                            Kenali berbagai produk kebutuhan masyarakat yang
+                            tersedia melalui Koperasi Desa Merah Putih Kedungsoko.
+                        </p>
+                        <a href="produk.html" class="read-more">Lihat Produk →</a>
+                    </div>
+                </article>
+
+                <article class="news-card"
+                    data-category="pengumuman"
+                    data-title="informasi pelayanan koperasi">
+
+                    <div class="news-image">
+                        <img src="koprasi.png" alt="Pelayanan koperasi">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">PENGUMUMAN</span>
+                        <h3>Informasi Pelayanan Koperasi</h3>
+                        <p>
+                            Masyarakat dapat menghubungi pengelola koperasi
+                            untuk memperoleh informasi mengenai pelayanan.
+                        </p>
+                        <a href="index.html#kontak" class="read-more">Hubungi Kami →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage" style="display:none;">
+                Berita tidak ditemukan.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3>Koperasi Desa Merah Putih Kedungsoko</h3>
+                <p>Bersama membangun ekonomi dan kesejahteraan masyarakat desa.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="berita.html">Berita</a>
+                <a href="index.html#kontak">Kontak</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Koperasi Desa Merah Putih Kedungsoko. Semua Hak Dilindungi.
+        </div>
+    </footer>
+
+    <script src="berita.js"></script>
+</body>
+</html>
